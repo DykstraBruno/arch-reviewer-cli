@@ -1,0 +1,55 @@
+name: Feature request
+description: Propose a new capability or rule category.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before opening a feature request, please search existing issues to avoid duplicates.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the use case in concrete terms.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How would the API / CLI / rules file change?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Existing tools, workarounds, or other approaches you weighed.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Which subsystem does this affect?
+      options:
+        - CLI / commander
+        - TokenOptimizer
+        - CodeAnalyzer (tree-sitter)
+        - RulesEngine
+        - GeminiProvider / new LLM provider
+        - Init / onboarding
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Are you willing to contribute?
+      options:
+        - label: I would like to send a PR for this.
