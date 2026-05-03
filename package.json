@@ -11,7 +11,9 @@
     ".": "./dist/cli.js"
   },
   "files": [
-    "dist/cli.js"
+    "dist/cli.js",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc --project tsconfig.json",
@@ -39,5 +41,29 @@
   },
   "engines": {
     "node": ">=20.0.0"
+  },
+  "keywords": [
+    "arch-review",
+    "architecture",
+    "code-review",
+    "clean-architecture",
+    "ai-agents",
+    "claude-code",
+    "gemini",
+    "tree-sitter",
+    "static-analysis",
+    "cli",
+    "typescript",
+    "pre-commit"
+  ],
+  "author": "Bruno Dykstra <brunodykstra@gmail.com> (https://github.com/DykstraBruno)",
+  "license": "MIT",
+  "homepage": "https://github.com/DykstraBruno/vibecodingfriendly#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DykstraBruno/vibecodingfriendly.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DykstraBruno/vibecodingfriendly/issues"
   }
 }
