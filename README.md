@@ -1,5 +1,12 @@
 ﻿# arch-reviewer-cli
 
+[![npm version](https://img.shields.io/npm/v/arch-reviewer-cli.svg)](https://www.npmjs.com/package/arch-reviewer-cli)
+[![CI](https://github.com/DykstraBruno/vibecodingfriendly/actions/workflows/ci.yml/badge.svg)](https://github.com/DykstraBruno/vibecodingfriendly/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org)
+[![npm downloads](https://img.shields.io/npm/dm/arch-reviewer-cli.svg)](https://www.npmjs.com/package/arch-reviewer-cli)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](./CONTRIBUTING.md)
+
 > Automated architectural code review for AI agents — Claude Code, Codex, Copilot and Cursor.
 
 Every time an AI generates or modifies code, `arch-reviewer` intercepts the diff, analyses the repository context, validates the output against your team's architectural rules and delivers precise feedback — **without wasting tokens**.
