@@ -153,7 +153,8 @@ function coerceViolation(v: unknown): ArchitecturalViolation | null {
   return violation;
 }
 
-function parseResponse(raw: string): GeminiReviewResponse {
+/** Exported for unit tests — not part of the public API. */
+export function parseResponse(raw: string): GeminiReviewResponse {
   // Strip markdown fences Gemini sometimes adds despite instructions
   const stripped = raw
     .replace(/^```(?:json)?\s*/m, "")
